@@ -1,0 +1,197 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+ul, ol{
+    list-style-type: none;
+}
+.container{
+    padding: 30px 50px;
+    margin: 0 auto;
+}
+/* all common css end */
+/* all  header part start */
+#headerPart{
+    margin: 34px 0;
+}
+
+.headerFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    gap: 30px;
+}
+.menu ul li{
+    color: #181818;
+    font-size: 18px ;
+    font-weight: 700;
+    transition: 0.5s;
+}
+.menu ul li:hover{
+    color: #5956E8;
+}
+.buttonBox button{
+    padding: 15px 25px;
+    background: #5956E8;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+/* all  header part end */
+/*  all second part style start  */
+
+
+#secondPart{
+    background: #5956E8 ;
+    padding: 150px 0 ;
+   
+}
+.bannerFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.content h1{
+    font-size: 65px;
+    color: white;
+    width: 501px;
+    font-weight: 700;
+    line-height: 80px;
+}
+.content p{
+    color: white;
+    width: 542px;
+    line-height: 27px;
+    padding-top: 25px;
+    padding-bottom: 30px;
+    
+}
+.content button{
+     padding: 13px 22px;
+     color: #5956E8;
+     background: white;
+     border-radius: 10px;
+     font-size: 18px;
+     font-weight: 500;
+     border: none;
+}
+.image img{
+    width: 480px;
+    height: 536px;
+}
+/*  all second part style end */
+/* service part style start */
+#servicePart{
+    padding: 100px 0;
+}
+.servicePartTop{
+    text-align: center;
+}
+.servicePartTop h3{
+    color: #181818;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.servicePartTop p{
+    color: rgba(24, 24, 24, 0.7);
+    width: 542px;
+    line-height: 27px;
+    margin: 0 auto;
+}
+.serviceFlex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.item{
+    padding: 63px 48px;
+    border: 1px solid #E3E3E3;
+    border-radius: 10px;
+    margin-top: 20px;
+    transform: 0.4s;
+}
+.item:hover{
+    box-shadow: 0px 6px 35px 0px rgba(0, 0, 0,0.08) ;
+} 
+.item h4{
+    font-size: 25px;
+    font-weight: 700;
+    color: #181818;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.item p{
+    color: rgba(24, 24, 24, 0.7);
+    line-height: 27px;
+    width: 274px;
+}
+
+/* service part style end */
+/* portfolio part start */
+.portfolioPartTop{
+    text-align: center;
+}
+.portfolioPartTop h3{
+    color: #181818;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.portfolioPartTop p{
+    color: rgba(24, 24, 24, 0.7);
+    width: 542px;
+    line-height: 27px;
+    margin: 0 auto;
+}
+.portfolioPartBottom{
+    margin-top: 20px;
+}
+/* portfolio part end */
+/* expart team part style start */
+.expartTeamPartTop{
+    text-align: center;
+}
+.expartTeamPartTop h3{
+     color: #181818;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.expartTeamPartTop p{
+     color: rgba(24, 24, 24, 0.7);
+    width: 542px;
+    line-height: 27px;
+    margin: 0 auto;
+}
+.expartTeamPartBottom{
+        margin-top: 20px;
+}
+   
+/* expart team part style end */
+/* customer experience style part start */
+.customerExperiencePartTop{
+    text-align: left;
+}
+.customerExperiencePartTop h3{
+    color: #181818;
+    font-size: 40px;
+    width: 603px;
+    font-weight: 700;
+}
+.customerExperiencePartTop p{
+     color: rgba(24, 24, 24, 0.7);
+    width: 542px;
+    line-height: 27px;
+    margin-top: 20px;
+}
+/* customer experience style part end */
+
+ 
